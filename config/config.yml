@@ -1,0 +1,16 @@
+
+
+env: dev
+storage_path: "./storage/storage.db"
+
+api:
+  url: "https://sfera.pochtabank.ru"
+  username: "dzhigantek"
+  password: "RXF5YnV6dXJlMDUwNSotNDU="
+
+database:
+  host: "172.18.1.106"
+  port: 5432
+  user: "monitoring"
+  password: "bW9uMzE0MTU="
+  dbname: "monitoring"
